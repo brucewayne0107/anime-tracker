@@ -282,10 +282,13 @@ def run(shows_path, status_path, check=check_source, now=None, cover_saver=save_
     for show in shows:
         prev = old.get(show["name"], {})
         p, s = check(show.get("primary")), check(show.get("secondary"))
-        # 某个来源这次失败了，就沿用上次成功的结果，避免页面闪回 0
+        # 某个来源这次失败了，就沿用上次成功的结果，避免页面闪回 0。
+        # 上次已经是沿用（stale）的也要继续沿用：huaren 会连续几轮 403 拦 GitHub 的机器，
+        # 只认 ok 的话第二次失败就把链接和集数丢了。
         for key, cur in (("primary", p), ("secondary", s)):
-            if cur and not cur["ok"] and (prev.get(key) or {}).get("ok"):
-                cur.update({k: v for k, v in prev[key].items() if k not in ("ok", "error")})
+            last = prev.get(key) or {}
+            if cur and not cur["ok"] and (last.get("ok") or last.get("stale")):
+                cur.update({k: v for k, v in last.items() if k not in ("ok", "error", "stale")})
                 cur["stale"] = True
         candidates = [x["latest"] for x in (p, s) if x and x.get("latest") is not None]
         latest = max(candidates) if candidates else prev.get("latest")

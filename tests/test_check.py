@@ -78,6 +78,12 @@ class RunTests(unittest.TestCase):
         self.assertEqual(r["latest"], 5)
         self.assertTrue(r["primary"]["stale"])
 
+        # 连续第二次失败：仍然沿用，链接不丢
+        check.run(shows, status, check=bad, now="T4")
+        r = json.loads(status.read_text())["shows"][0]
+        self.assertEqual((r["latest"], r["primary"]["latest"], r["primary"]["url"]), (5, 5, "u"))
+        self.assertTrue(r["primary"]["stale"])
+
 
 class BaselineTests(unittest.TestCase):
     def test_watched_defaults_to_latest_when_added(self):
