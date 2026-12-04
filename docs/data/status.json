@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-03T02:05:29+00:00",
+  "checked_at": "2026-12-04T04:10:08+00:00",
   "shows": [
     {
       "name": "仙逆",
@@ -120,8 +120,8 @@
       "day": 5,
       "time": "10:00",
       "note": null,
-      "latest": 105,
-      "updated_at": "2026-11-27T12:08:51+00:00",
+      "latest": 106,
+      "updated_at": "2026-12-04T04:10:08+00:00",
       "cover": "covers/a9d564904113.jpg",
       "cover_src": "https://static.huarenlivewebsite.top/piccdn/olo/anime/2845_image.jpg",
       "primary": {
@@ -133,7 +133,7 @@
         "type": "huaren"
       },
       "secondary": {
-        "latest": 105,
+        "latest": 106,
         "url": "https://www.ikanbot.com/play/807348",
         "page": "https://www.ikanbot.com/play/807348",
         "cover": "https://img2.doubanio.com/view/photo/m_ratio_poster/public/p2892763331.jpg",
