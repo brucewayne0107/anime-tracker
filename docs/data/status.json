@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-09T11:12:18+00:00",
+  "checked_at": "2026-12-10T02:56:50+00:00",
   "shows": [
     {
       "name": "仙逆",
@@ -13,14 +13,12 @@
       "cover": "covers/c29ea3765bef.jpg",
       "cover_src": "https://static.huarenlivewebsite.top/piccdn/olo/anime/109_image.jpg",
       "primary": {
-        "ok": false,
-        "error": "HTTPError: HTTP Error 403: Forbidden",
-        "page": "https://huaren.live/voddetail/109.html",
-        "type": "huaren",
         "latest": 170,
         "url": "https://huaren.live/vodplay/109-1-171.html",
+        "page": "https://huaren.live/voddetail/109.html",
         "cover": "https://static.huarenlivewebsite.top/piccdn/olo/anime/109_image.jpg",
-        "stale": true
+        "ok": true,
+        "type": "huaren"
       },
       "secondary": {
         "latest": 170,
@@ -43,14 +41,12 @@
       "cover": "covers/10dfa7b18c98.jpg",
       "cover_src": "https://static.huarenlivewebsite.top/piccdn/olo/anime/91978_image.jpg",
       "primary": {
-        "ok": false,
-        "error": "HTTPError: HTTP Error 403: Forbidden",
-        "page": "https://huaren.live/voddetail/91978.html",
-        "type": "huaren",
         "latest": 112,
         "url": "https://huaren.live/vodplay/91978-1-112.html",
+        "page": "https://huaren.live/voddetail/91978.html",
         "cover": "https://static.huarenlivewebsite.top/piccdn/olo/anime/91978_image.jpg",
-        "stale": true
+        "ok": true,
+        "type": "huaren"
       },
       "secondary": {
         "latest": 112,
@@ -313,14 +309,12 @@
       "cover": "covers/a14887221281.jpg",
       "cover_src": "https://static.huarenlivewebsite.top/piccdn/olo/anime/93084_image.jpg",
       "primary": {
-        "ok": false,
-        "error": "HTTPError: HTTP Error 403: Forbidden",
-        "page": "https://huaren.live/voddetail/93084.html",
-        "type": "huaren",
         "latest": 219,
         "url": "https://huaren.live/vodplay/93084-1-222.html",
+        "page": "https://huaren.live/voddetail/93084.html",
         "cover": "https://static.huarenlivewebsite.top/piccdn/olo/anime/93084_image.jpg",
-        "stale": true
+        "ok": true,
+        "type": "huaren"
       },
       "secondary": {
         "latest": 219,
@@ -343,14 +337,12 @@
       "cover": "covers/2b066977d772.jpg",
       "cover_src": "https://img.jisuimage.com/cover/46ca629891f3c3bd16b4a4978d31e483.jpg",
       "primary": {
-        "ok": false,
-        "error": "HTTPError: HTTP Error 403: Forbidden",
-        "page": "https://huaren.live/voddetail/180956.html",
-        "type": "huaren",
         "latest": 27,
         "url": "https://huaren.live/vodplay/180956-1-28.html",
+        "page": "https://huaren.live/voddetail/180956.html",
         "cover": "https://img.jisuimage.com/cover/46ca629891f3c3bd16b4a4978d31e483.jpg",
-        "stale": true
+        "ok": true,
+        "type": "huaren"
       },
       "secondary": {
         "latest": 27,
@@ -373,14 +365,12 @@
       "cover": "covers/7545a77a701f.jpg",
       "cover_src": "https://static.huarenlivewebsite.top/piccdn/olo/anime/202008_image.jpg",
       "primary": {
-        "ok": false,
-        "error": "HTTPError: HTTP Error 403: Forbidden",
-        "page": "https://huaren.live/voddetail/202008.html",
-        "type": "huaren",
         "latest": 16,
         "url": "https://huaren.live/vodplay/202008-1-16.html",
+        "page": "https://huaren.live/voddetail/202008.html",
         "cover": "https://static.huarenlivewebsite.top/piccdn/olo/anime/202008_image.jpg",
-        "stale": true
+        "ok": true,
+        "type": "huaren"
       },
       "secondary": {
         "latest": 16,
@@ -403,14 +393,12 @@
       "cover": "covers/7127adb8a8d9.jpg",
       "cover_src": "https://static.huarenlivewebsite.top/piccdn/olo/anime/203754_image.jpg",
       "primary": {
-        "ok": false,
-        "error": "HTTPError: HTTP Error 403: Forbidden",
-        "page": "https://huaren.live/voddetail/203754.html",
-        "type": "huaren",
         "latest": 16,
         "url": "https://huaren.live/vodplay/203754-1-16.html",
+        "page": "https://huaren.live/voddetail/203754.html",
         "cover": "https://static.huarenlivewebsite.top/piccdn/olo/anime/203754_image.jpg",
-        "stale": true
+        "ok": true,
+        "type": "huaren"
       },
       "secondary": {
         "latest": 16,
@@ -433,14 +421,12 @@
       "cover": "covers/2713893506f8.jpg",
       "cover_src": "https://static.huarenlivewebsite.top/piccdn/olo/anime/201038_image.jpg",
       "primary": {
-        "ok": false,
-        "error": "HTTPError: HTTP Error 403: Forbidden",
-        "page": "https://huaren.live/voddetail/201038.html",
-        "type": "huaren",
         "latest": 18,
         "url": "https://huaren.live/vodplay/201038-1-18.html",
+        "page": "https://huaren.live/voddetail/201038.html",
         "cover": "https://static.huarenlivewebsite.top/piccdn/olo/anime/201038_image.jpg",
-        "stale": true
+        "ok": true,
+        "type": "huaren"
       },
       "secondary": {
         "latest": 18,
