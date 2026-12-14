@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-14T00:50:09+00:00",
+  "checked_at": "2026-12-14T19:01:39+00:00",
   "shows": [
     {
       "name": "仙逆",
@@ -21,12 +21,14 @@
         "type": "huaren"
       },
       "secondary": {
+        "ok": false,
+        "error": "ValueError: 搜索「仙逆」没找到可用条目（候选 1 个，页面「\n        仙逆-爱看机器人搜索-ikanbot.com\n    」）['951698: The read operation timed out']",
+        "page": "https://www.ikanbot.com/play/951698",
+        "type": "ikanbot",
         "latest": 171,
         "url": "https://www.ikanbot.com/play/951698",
-        "page": "https://www.ikanbot.com/play/951698",
         "cover": "https://tyyswimg.com/upload/vod/20260117-1/d7d06795085650b61b5a95bca2312afa.jpg",
-        "ok": true,
-        "type": "ikanbot"
+        "stale": true
       }
     },
     {
@@ -64,20 +66,20 @@
       "day": 2,
       "time": "10:00",
       "note": null,
-      "latest": 21,
-      "updated_at": "2026-12-07T07:59:29+00:00",
+      "latest": 22,
+      "updated_at": "2026-12-14T19:01:39+00:00",
       "cover": "covers/ea4b6b4c38d5.jpg",
       "cover_src": "https://static.huarenlivewebsite.top/piccdn/olo/anime/200993_image.jpg",
       "primary": {
-        "latest": 21,
-        "url": "https://huaren.live/vodplay/200993-1-21.html",
+        "latest": 22,
+        "url": "https://huaren.live/vodplay/200993-1-22.html",
         "page": "https://huaren.live/voddetail/200993.html",
         "cover": "https://static.huarenlivewebsite.top/piccdn/olo/anime/200993_image.jpg",
         "ok": true,
         "type": "huaren"
       },
       "secondary": {
-        "latest": 21,
+        "latest": 22,
         "url": "https://www.ikanbot.com/play/1000314",
         "page": "https://www.ikanbot.com/play/1000314",
         "cover": "https://img1.doubanio.com/view/photo/m_ratio_poster/public/p2934481830.jpg",
