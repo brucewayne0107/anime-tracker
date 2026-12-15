@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-14T19:01:39+00:00",
+  "checked_at": "2026-12-15T15:23:21+00:00",
   "shows": [
     {
       "name": "仙逆",
@@ -21,14 +21,12 @@
         "type": "huaren"
       },
       "secondary": {
-        "ok": false,
-        "error": "ValueError: 搜索「仙逆」没找到可用条目（候选 1 个，页面「\n        仙逆-爱看机器人搜索-ikanbot.com\n    」）['951698: The read operation timed out']",
-        "page": "https://www.ikanbot.com/play/951698",
-        "type": "ikanbot",
         "latest": 171,
         "url": "https://www.ikanbot.com/play/951698",
+        "page": "https://www.ikanbot.com/play/951698",
         "cover": "https://tyyswimg.com/upload/vod/20260117-1/d7d06795085650b61b5a95bca2312afa.jpg",
-        "stale": true
+        "ok": true,
+        "type": "ikanbot"
       }
     },
     {
