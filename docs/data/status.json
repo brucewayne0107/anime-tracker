@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-16T08:29:46+00:00",
+  "checked_at": "2026-12-16T19:25:43+00:00",
   "shows": [
     {
       "name": "仙逆",
@@ -92,20 +92,20 @@
       "day": 4,
       "time": "10:00",
       "note": null,
-      "latest": 16,
-      "updated_at": "2026-12-09T11:12:18+00:00",
+      "latest": 17,
+      "updated_at": "2026-12-16T19:25:43+00:00",
       "cover": "covers/067685e408be.jpg",
       "cover_src": "https://static.huarenlivewebsite.top/piccdn/olo/anime/202541_image.jpg",
       "primary": {
-        "latest": 16,
-        "url": "https://huaren.live/vodplay/202541-1-16.html",
+        "latest": 17,
+        "url": "https://huaren.live/vodplay/202541-1-17.html",
         "page": "https://huaren.live/voddetail/202541.html",
         "cover": "https://static.huarenlivewebsite.top/piccdn/olo/anime/202541_image.jpg",
         "ok": true,
         "type": "huaren"
       },
       "secondary": {
-        "latest": 16,
+        "latest": 17,
         "url": "https://www.ikanbot.com/play/1011857",
         "page": "https://www.ikanbot.com/play/1011857",
         "cover": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2935476007.jpg",
@@ -134,9 +134,9 @@
       },
       "secondary": {
         "latest": 107,
-        "url": "https://www.ikanbot.com/play/952514",
-        "page": "https://www.ikanbot.com/play/952514",
-        "cover": "https://tyyswimg.com/upload/vod/20260120-1/7e2eb35a98af6ec9e040e56cdb438aae.jpg",
+        "url": "https://www.ikanbot.com/play/807348",
+        "page": "https://www.ikanbot.com/play/807348",
+        "cover": "https://img2.doubanio.com/view/photo/m_ratio_poster/public/p2892763331.jpg",
         "ok": true,
         "type": "ikanbot"
       }
