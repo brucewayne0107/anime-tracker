@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-19T14:57:51+00:00",
+  "checked_at": "2026-12-19T19:05:36+00:00",
   "shows": [
     {
       "name": "仙逆",
@@ -357,12 +357,14 @@
         "type": "huaren"
       },
       "secondary": {
+        "ok": false,
+        "error": "ValueError: 搜索「财神窦占龙」没找到可用条目（候选 1 个，页面「\n        财神窦占龙-爱看机器人搜索-ikanbot\n    」）['1006285: The read operation timed out']",
+        "page": "https://www.ikanbot.com/play/1006285",
+        "type": "ikanbot",
         "latest": 16,
         "url": "https://www.ikanbot.com/play/1006285",
-        "page": "https://www.ikanbot.com/play/1006285",
         "cover": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2934809957.jpg",
-        "ok": true,
-        "type": "ikanbot"
+        "stale": true
       }
     },
     {
