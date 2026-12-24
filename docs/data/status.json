@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-23T13:39:24+00:00",
+  "checked_at": "2026-12-24T18:41:41+00:00",
   "shows": [
     {
       "name": "仙逆",
@@ -217,12 +217,14 @@
         "type": "huaren"
       },
       "secondary": {
+        "ok": false,
+        "error": "ValueError: 搜索「星辰变 第七季」没找到可用条目（候选 1 个，页面「\n        星辰变 第七季-爱看机器人搜索-ikanbot\n    」）['974833: The read operation timed out']",
+        "page": "https://www.ikanbot.com/play/974833",
+        "type": "ikanbot",
         "latest": 12,
         "url": "https://www.ikanbot.com/play/974833",
-        "page": "https://www.ikanbot.com/play/974833",
         "cover": "https://img1.doubanio.com/view/photo/m_ratio_poster/public/p2931772910.jpg",
-        "ok": true,
-        "type": "ikanbot"
+        "stale": true
       }
     },
     {
