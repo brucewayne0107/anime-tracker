@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-25T10:22:40+00:00",
+  "checked_at": "2026-12-26T01:07:16+00:00",
   "shows": [
     {
       "name": "仙逆",
@@ -176,13 +176,13 @@
       "day": 6,
       "time": "09:00",
       "note": null,
-      "latest": 25,
-      "updated_at": "2026-12-19T09:06:12+00:00",
+      "latest": 26,
+      "updated_at": "2026-12-26T01:07:16+00:00",
       "cover": "covers/5f2be2b5b7f9.jpg",
       "cover_src": "https://static.huarenlivewebsite.top/piccdn/olo/anime/200576_image.jpg",
       "primary": {
-        "latest": 25,
-        "url": "https://huaren.live/vodplay/200576-1-25.html",
+        "latest": 26,
+        "url": "https://huaren.live/vodplay/200576-1-26.html",
         "page": "https://huaren.live/voddetail/200576.html",
         "cover": "https://static.huarenlivewebsite.top/piccdn/olo/anime/200576_image.jpg",
         "ok": true,
