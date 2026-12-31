@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-30T21:18:07+00:00",
+  "checked_at": "2026-12-31T06:10:02+00:00",
   "shows": [
     {
       "name": "仙逆",
@@ -190,9 +190,9 @@
       },
       "secondary": {
         "latest": 26,
-        "url": "https://www.ikanbot.com/play/997757",
-        "page": "https://www.ikanbot.com/play/997757",
-        "cover": "https://tyyswimg2.com/upload/vod/20260719-1/ece52a85927f9be78a891ae2cf94fb36.jpg",
+        "url": "https://www.ikanbot.com/play/997376",
+        "page": "https://www.ikanbot.com/play/997376",
+        "cover": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2934192712.jpg",
         "ok": true,
         "type": "ikanbot"
       }
